@@ -16,11 +16,8 @@ mkmklms
 The following images show the preliminary power budget for the Motor and Rotation Control subsystem.
 
 
-<img src="https://williamlayja.github.io/wlayja_RAS304_F26/05-Power-Budget/budgetPg1.png" alt="Power Budget Page 1">
-
-<img src="https://williamlayja.github.io/wlayja_RAS304_F26/05-Power-Budget/budgetPg2.png" alt="Power Budget Page 2">
-
-<img src="https://williamlayja.github.io/wlayja_RAS304_F26/05-Power-Budget/budgetPg3.png" alt="Power Budget Page 3">
+![Power_budgetPg1](budgetPg1.png)
+![Power_budgetPg2](budgetPg2.png)
 
 ## Conclusions
 
