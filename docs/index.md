@@ -14,10 +14,12 @@ for<br>
 **Submission: December, 11, 2026**
 </center>
 
+![Team_logo](Team_logo.png)
+
 ## Introduction
 
 * This is my Github Datasheet submission reposityory for RAS 304 
-
+s
 ### Project Summary
 
 * Team lead working on development of the motor and LiDAR sensor module for Project Pheonix Phorse.
