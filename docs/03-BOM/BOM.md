@@ -77,7 +77,7 @@ The following links provide technical information for major subsystem components
 | FAN8100N Motor Driver | [Datasheet](https://rocelec.widen.net/view/pdf/1pizbjqffm/FAIRS23777-1.pdf?t.download=true&u=5oefqw) |
 | LM7805 Voltage Regulator | [Datasheet](https://www.htckorea.co.kr/Datasheet/Voltage%20Regulator/LM78xx.pdf) |
 | 6-Wire Slip Ring | [Datasheet](https://cdn-shop.adafruit.com/datasheets/SRC022A-6.pdf) |
-| ST VL53L1X LiDAR Sensor | [Product Documentation](https://holybro.com/products/st-vl53l1x-lidar) |
+| ST VL53L1X LiDAR Sensor | [Datasheet](https://holybro.com/products/st-vl53l1x-lidar) |
 
 ## Final Notes
 
