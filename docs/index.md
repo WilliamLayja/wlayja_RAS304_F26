@@ -11,22 +11,29 @@ as part of<br>
 for<br>
 <font size= "4"> Team 105 </font><br>
 
-**Submission: October, 29, 2026**
+**Submission: December, 11, 2026**
 </center>
 
 ## Introduction
 
-* This is my current Github Datasheet submission reposityory for RAS 304 
+* This is my Github Datasheet submission reposityory for RAS 304 
 
 ### Project Summary
 
+* Team lead working on development of the motor and LiDAR sensor module for Project Pheonix Phorse.
 * I can now edit this git repository through VScode.
-* I will be meeting with my team soon to complete our project. [team report.](https://ras304-f26-105.github.io/RAS304-F26-105/)
+* Link to Project Pheonix Phorse handheld LiDAR module is here: [team report.](https://ras304-f26-105.github.io/RAS304-F26-105/)
 
+### Final PCB Design Photos
+
+![Final_PCB_Photo1](Final_PCB_Photo1.png)
+![Final_PCB_Photo2](Final_PCB_Photo2.png)
 
 ### My Contribution
 
 * I completed connection for my git repository and my VScode.
+* I worked as team lead for assigninng partitians, setting up group meetings, and overall success managment over the team.
+* I worked on making a PCB that contained the motor and LiDAR sensor modules for our project.
 
 To review the details listed of the material used to construct the subsection, you can review it in the ["BOM"](https://williamlayja.github.io/wlayja_RAS304_F26/03-BOM/BOM/) section of the datasheet.
 
