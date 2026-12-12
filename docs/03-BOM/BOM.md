@@ -83,4 +83,4 @@ The following links provide technical information for major subsystem components
 
 All components listed in the KiCad schematic have been documented in the Bill of Materials. Existing components are identified as provided materials, while additional components have been assigned suppliers and estimated costs.
 
-Component footprints, final fuse rating, and part compatibility will be verified before PCB assembly and integration.
+Component footprints, final fuse rating, and part compatibility have been verified before PCB assembly and integration.
