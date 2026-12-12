@@ -26,8 +26,8 @@ for<br>
 
 ### Final PCB Design Photos
 
-![Final_PCB_Photo1](Final_PCB_Photo1.png)
-![Final_PCB_Photo2](Final_PCB_Photo2.png)
+![Final_PCB_Photo1](Final_PCB_Photo1.jpg)
+![Final_PCB_Photo2](Final_PCB_Photo2.jpg)
 
 ### My Contribution
 
