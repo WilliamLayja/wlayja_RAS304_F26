@@ -77,9 +77,3 @@ nav:
   - Schematic: 04-Schematic/schematic.md
   - PCB: 05-PCB/PCB.md
   - Power Budget: 06-Power-Budget/Power-Budget.md
-  - Appendix:
-      - Overview: Appendix/index.md
-      - Another Subfile: Appendix/another-subfile.md
-      - Markdown Examples: Appendix/basic-markdown-examples.md
-      - Charts: Appendix/charts.md
-      - ESP32 Table: Appendix/esp-32-table.md
